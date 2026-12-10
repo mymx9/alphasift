@@ -1,0 +1,249 @@
+{
+  "session": "asia",
+  "date": "2026-12-09",
+  "finished_at": "2026-12-10T01:06:50+00:00",
+  "entries": [
+    {
+      "market": "cn",
+      "strategy": "balanced_alpha",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "88fdb6ffa3f4",
+      "picks": 0,
+      "snapshot_source": "sina",
+      "degradation": 1,
+      "seconds": 7.6
+    },
+    {
+      "market": "cn",
+      "strategy": "blue_chip_income",
+      "track": "rules",
+      "status": "failed",
+      "error": "Supplied snapshot for market 'cn' cannot run 'blue_chip_income' (missing required columns: volume_ratio)",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "capital_heat",
+      "track": "rules",
+      "status": "failed",
+      "error": "Supplied snapshot for market 'cn' cannot run 'capital_heat' (missing required columns: volume_ratio)",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "dual_low",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "26a84ce71bdc",
+      "picks": 0,
+      "snapshot_source": "sina",
+      "degradation": 1,
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "low_volatility_quality",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "6b82e0b6f178",
+      "picks": 0,
+      "snapshot_source": "sina",
+      "degradation": 1,
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "momentum_quality",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "7700a9ffb9d4",
+      "picks": 0,
+      "snapshot_source": "sina",
+      "degradation": 1,
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "oversold_reversal",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "248f40690c12",
+      "picks": 0,
+      "snapshot_source": "sina",
+      "degradation": 1,
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "quality_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "f95ce7319ec1",
+      "picks": 0,
+      "snapshot_source": "sina",
+      "degradation": 1,
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "shrink_pullback",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "dc6a860441c3",
+      "picks": 0,
+      "snapshot_source": "sina",
+      "degradation": 1,
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "volume_breakout",
+      "track": "rules",
+      "status": "failed",
+      "error": "Supplied snapshot for market 'cn' cannot run 'volume_breakout' (missing required columns: volume_ratio)",
+      "seconds": 0.0
+    },
+    {
+      "market": "hk",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "fdc8f130bcb4",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.1
+    },
+    {
+      "market": "jp",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "b4f10e1f8272",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "kr",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "cf4d054bf587",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 0,
+      "seconds": 0.0
+    },
+    {
+      "market": "tw",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "skipped_holiday",
+      "error": "market closed (quotes 2026-12-09, benchmark 2026-12-08 < 2026-12-10)",
+      "seconds": 0.0
+    },
+    {
+      "market": "in",
+      "strategy": "global_value",
+      "track": "rules",
+      "status": "ok",
+      "run_id": "0c656e0fc8b2",
+      "picks": 5,
+      "snapshot_source": "yahoo_screener",
+      "degradation": 1,
+      "seconds": 0.2
+    }
+  ],
+  "effective_dates": {
+    "cn": "2026-12-09",
+    "hk": "2026-12-09",
+    "jp": "2026-12-10",
+    "kr": "2026-12-10",
+    "in": "2026-12-09"
+  },
+  "ai_entries": [
+    {
+      "market": "cn",
+      "strategy": "balanced_alpha",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "No candidates after hard filter",
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "blue_chip_income",
+      "track": "ai",
+      "status": "failed",
+      "error": "Supplied snapshot for market 'cn' cannot run 'blue_chip_income' (missing required columns: volume_ratio)",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "capital_heat",
+      "track": "ai",
+      "status": "failed",
+      "error": "Supplied snapshot for market 'cn' cannot run 'capital_heat' (missing required columns: volume_ratio)",
+      "seconds": 0.0
+    },
+    {
+      "market": "cn",
+      "strategy": "dual_low",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "No candidates after hard filter",
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "low_volatility_quality",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "No candidates after hard filter",
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "momentum_quality",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "No candidates after hard filter",
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "oversold_reversal",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "No candidates after hard filter",
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "quality_value",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "No candidates after hard filter",
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "shrink_pullback",
+      "track": "ai",
+      "status": "skipped_llm_degraded",
+      "error": "No candidates after hard filter",
+      "seconds": 0.1
+    },
+    {
+      "market": "cn",
+      "strategy": "volume_breakout",
+      "track": "ai",
+      "status": "failed",
+      "error": "Supplied snapshot for market 'cn' cannot run 'volume_breakout' (missing required columns: volume_ratio)",
+      "seconds": 0.0
+    }
+  ]
+}
